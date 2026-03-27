@@ -4,13 +4,15 @@ class Calculator:
         return a + b
 
     def subtract(self, a: float, b: float) -> float:
-        # TODO(aluno): implementar subtracao.
-        raise NotImplementedError("Metodo subtract ainda nao foi implementado.")
+        """Realiza a subtração de dois números."""
+        return a - b
 
     def multiply(self, a: float, b: float) -> float:
-        # TODO(aluno): implementar multiplicacao.
-        raise NotImplementedError("Metodo multiply ainda nao foi implementado.")
+        """Realiza a multiplicação de dois números."""
+        return a * b
 
     def divide(self, a: float, b: float) -> float:
-        # TODO(aluno): implementar divisao e tratar divisao por zero.
-        raise NotImplementedError("Metodo divide ainda nao foi implementado.")
+        """Realiza a divisão de dois números e trata a divisão por zero."""
+        if b == 0:
+            raise ValueError("Erro: Não é possível dividir por zero.")
+        return a / b
